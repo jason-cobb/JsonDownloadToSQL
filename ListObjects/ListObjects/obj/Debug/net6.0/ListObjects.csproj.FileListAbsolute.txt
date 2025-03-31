@@ -1,0 +1,15 @@
+C:\Users\jason\source\repos\ListObjects\ListObjects\bin\Debug\net6.0\ListObjects.exe
+C:\Users\jason\source\repos\ListObjects\ListObjects\bin\Debug\net6.0\ListObjects.deps.json
+C:\Users\jason\source\repos\ListObjects\ListObjects\bin\Debug\net6.0\ListObjects.runtimeconfig.json
+C:\Users\jason\source\repos\ListObjects\ListObjects\bin\Debug\net6.0\ListObjects.dll
+C:\Users\jason\source\repos\ListObjects\ListObjects\bin\Debug\net6.0\ListObjects.pdb
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\ListObjects.csproj.AssemblyReference.cache
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\ListObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\ListObjects.AssemblyInfoInputs.cache
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\ListObjects.AssemblyInfo.cs
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\ListObjects.csproj.CoreCompileInputs.cache
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\ListObjects.dll
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\refint\ListObjects.dll
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\ListObjects.pdb
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\ListObjects.genruntimeconfig.cache
+C:\Users\jason\source\repos\ListObjects\ListObjects\obj\Debug\net6.0\ref\ListObjects.dll

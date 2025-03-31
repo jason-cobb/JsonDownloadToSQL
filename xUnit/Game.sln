@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32526.322
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameEngine", "xUnit\GameEngine.csproj", "{765D7A90-7730-47BD-B744-1AA4B9975803}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameEngine.Tests", "GameEngine.Tests\GameEngine.Tests.csproj", "{BEDDB0FE-16C3-4DE8-BF5E-D2599BD254E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{765D7A90-7730-47BD-B744-1AA4B9975803}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{765D7A90-7730-47BD-B744-1AA4B9975803}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{765D7A90-7730-47BD-B744-1AA4B9975803}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{765D7A90-7730-47BD-B744-1AA4B9975803}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEDDB0FE-16C3-4DE8-BF5E-D2599BD254E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEDDB0FE-16C3-4DE8-BF5E-D2599BD254E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEDDB0FE-16C3-4DE8-BF5E-D2599BD254E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEDDB0FE-16C3-4DE8-BF5E-D2599BD254E5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18A0E2E2-3378-4FA1-85A0-C13DD164D6FB}
+	EndGlobalSection
+EndGlobal

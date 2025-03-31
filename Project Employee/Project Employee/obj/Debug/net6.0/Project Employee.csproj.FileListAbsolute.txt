@@ -1,0 +1,16 @@
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\Project Employee.csproj.AssemblyReference.cache
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\Project Employee.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\Project Employee.AssemblyInfoInputs.cache
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\Project Employee.AssemblyInfo.cs
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\Project Employee.csproj.CoreCompileInputs.cache
+C:\Users\jason\source\repos\Project Employee\Project Employee\bin\Debug\net6.0\Project Employee.exe
+C:\Users\jason\source\repos\Project Employee\Project Employee\bin\Debug\net6.0\Project Employee.deps.json
+C:\Users\jason\source\repos\Project Employee\Project Employee\bin\Debug\net6.0\Project Employee.runtimeconfig.json
+C:\Users\jason\source\repos\Project Employee\Project Employee\bin\Debug\net6.0\Project Employee.dll
+C:\Users\jason\source\repos\Project Employee\Project Employee\bin\Debug\net6.0\Project Employee.pdb
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\Project Employee.dll
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\refint\Project Employee.dll
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\Project Employee.pdb
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\Project Employee.genruntimeconfig.cache
+C:\Users\jason\source\repos\Project Employee\Project Employee\obj\Debug\net6.0\ref\Project Employee.dll
+C:\Users\jason\source\repos\Project Employee\Project Employee\bin\Debug\net6.0\employees.json

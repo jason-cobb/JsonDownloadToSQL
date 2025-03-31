@@ -1,0 +1,6 @@
+C:\Users\jason\source\repos\MudBlazorTemplates1\MudBlazorTemplates1\obj\Debug\net6.0\PrimeRateScraperService.csproj.AssemblyReference.cache
+C:\Users\jason\source\repos\MudBlazorTemplates1\MudBlazorTemplates1\obj\Debug\net6.0\PrimeRateScraperService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jason\source\repos\MudBlazorTemplates1\MudBlazorTemplates1\obj\Debug\net6.0\PrimeRateScraperService.AssemblyInfoInputs.cache
+C:\Users\jason\source\repos\MudBlazorTemplates1\MudBlazorTemplates1\obj\Debug\net6.0\PrimeRateScraperService.AssemblyInfo.cs
+C:\Users\jason\source\repos\MudBlazorTemplates1\MudBlazorTemplates1\obj\Debug\net6.0\PrimeRateScraperService.csproj.CoreCompileInputs.cache
+C:\Users\jason\source\repos\MudBlazorTemplates1\MudBlazorTemplates1\obj\Debug\net6.0\PrimeRateScraperService.MvcApplicationPartsAssemblyInfo.cache

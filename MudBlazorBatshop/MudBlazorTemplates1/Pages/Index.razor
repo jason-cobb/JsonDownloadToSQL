@@ -1,0 +1,195 @@
+﻿
+
+@using Batshop.Dto;
+@using System.Text;
+@inject HttpClient httpClient;
+@inject IConfiguration Configuration;
+@inject IDialogService DialogService
+@inject ISnackbar Snackbar
+@page "/"
+
+<PageTitle>Shop Fastpitch Bats</PageTitle>
+
+<MudStack Row="true" Class="border-solid mud-border-primary border-4 flex-sm-row justify-space-between pa-2 " Width="100%">
+
+    
+    <MudItem>
+            <MudImage Style="max-height:70px"  Src="/desktop/logo.jpg" Alt="Fastpitch Logo" />
+    </MudItem>
+    <MudItem >
+            <MudText Color="Color.Primary" Typo="Typo.h3" >Shop Fastpitch Bats </MudText>
+    </MudItem>
+    <MudItem Class="d-none d-md-flex">
+            <MudImage Style="max-height:70px" Class="pa-4 mud-theme-primary rounded relative" Src="https://www.republicbank.com/wp-content/themes/ncr-child-theme/images/img-tagline.png" Alt="It's just easier here." />
+    </MudItem>
+    
+</MudStack>
+
+<MudPaper  Width="100%" Square="true">
+   
+    <MudTable Class="justify-space-around" Items="@Elements" FixedHeader="@fixed_header" Height="@(fixed_header ?"700px":"")" Filter="new Func<LOSProduct, bool>(FilterFunc1)" @bind-SelectedItem="selectedItem1">
+         <ToolBarContent>
+            
+            <MudTextField @bind-Value="_searchString" Placeholder="Search" Adornment="Adornment.Start" Immediate="true"
+                          AdornmentIcon="@Icons.Material.Filled.Search" IconSize="Size.Large" Class="mt-0"></MudTextField>
+            <MudSpacer />
+            <MudButton Variant="Variant.Filled" Color="Color.Success" OnClick="(e => CreateDialog(maxWidth))">Add Product</MudButton>
+        <MudButton @onclick="OpenDialog" Variant="Variant.Filled" Color="Color.Primary">
+    Open Simple Dialog
+</MudButton>
+        </ToolBarContent>
+         <HeaderContent >
+                        <MudTh>ProductID</MudTh>
+                        <MudTh>Bat Brand</MudTh>
+                        <MudTh>Bat Model</MudTh>
+                        <MudTh>ModelYear</MudTh>
+                        <MudTh>Length</MudTh>
+                        <MudTh>Drop weight</MudTh>
+         </HeaderContent>
+         <RowTemplate>
+                        <MudTd DataLabel="Product ID">@context.LOSProductId</MudTd>
+                        <MudTd DataLabel="name">@context.ProductName</MudTd>
+                        <MudTd DataLabel="code">@context.ProductCode</MudTd>
+                        <MudTd DataLabel="system">@context.LOSSytemId</MudTd>
+                        <MudTd DataLabel="status">@context.LOSProductStatusId</MudTd>
+                        <MudTd DataLabel="actions">
+                            <MudButton Variant="Variant.Filled" StartIcon="@Icons.Material.Filled.Edit" Color="Color.Info" Size="Size.Small" OnClick="(e=> UpdateDialog(context, maxWidth))">Edit</MudButton>
+                        </MudTd>
+          </RowTemplate>
+          <PagerContent>
+                        <MudTablePager PageSizeOptions="new int[] { 10, 25, 50, 100, int.MaxValue }" InfoFormat="@($"{infoFormat}")" HorizontalAlignment="HorizontalAlignment.Left" HidePageNumber="@hidePageNumber" HidePagination="@hidePagination" HideRowsPerPage="@hideRowsPerPage" />
+                        <MudSpacer />
+                     
+          </PagerContent>
+    </MudTable>
+</MudPaper>
+
+
+@code {
+
+    //price and add to cart on dialog
+     private void OpenDialog()
+    {
+        var options = new DialogOptions { CloseOnEscapeKey = true };
+        DialogService.Show<DialogUsageExample_Dialog>("Select Bat size", options);
+    }
+    bool fixed_header = true;
+
+    private bool _hidePosition;
+    private bool _loading;
+    private bool hidePageNumber;
+    private bool hidePagination;
+    private bool hideRowsPerPage;
+    private string infoFormat = "{first_item}-{last_item} of {all_items}";
+    private string _searchString ="";
+
+   // private GetLOSProductResult result = new GetLOSProductResult();
+    private List<Product> Elements;
+    //private List<LOSSystem> systems;
+    //private List<LOSProductStatus> statuses;
+    private DialogOptions maxWidth = new DialogOptions{MaxWidth = MaxWidth.Medium, FullWidth = true};
+    //private LOSProduct selectedItem1 = null;
+    //private HashSet<LOSProduct> selectedItems = new HashSet<LOSProduct>();
+
+    protected override async Task OnInitializedAsync()
+    {
+        string endpointUrl = Configuration["los_integration_endpoint"] + Configuration["los_integration_getallproducts"];
+
+        try{
+            APIClient apiClient = new APIClient(Configuration);
+            Elements = await apiClient.GetProductsRequestAsync();
+
+            systems = await apiClient.GetSystems();
+            statuses = await apiClient.GetStatuses();
+        }catch(Exception e){
+            Console.WriteLine($"Exception ocurred : {e.Message} {e.StackTrace}");
+            Elements = new List<LOSProduct>();
+        }
+    }
+    private bool FilterFunc1(LOSProduct element) => FilterFunc(element, _searchString);
+    private bool FilterFunc(LOSProduct element, string searchString)
+    {
+        //split seachString into a list
+        //foreach word in the list, check to see if a match
+        List<String> list = new List<String>();
+        list = searchString.Split(' ').ToList<string>();
+        bool isMatch = true;
+        bool isWordWithinString = false;
+        foreach(string str in list)
+        {
+            //does it contain the word from searchString 
+            isWordWithinString = ((string.IsNullOrWhiteSpace(str)) || (element.ProductCode.Contains(str, StringComparison.OrdinalIgnoreCase)) || (element.ProductName.Contains(str, StringComparison.OrdinalIgnoreCase)) || ($"{element.LOSProductStatusId} {element.LOSProductStatusId} {element.LOSProductId}".Contains(str)));
+            if(!isWordWithinString)
+            {
+                isMatch = false;
+            }
+        }
+
+        return isMatch;
+    }
+
+    private async Task UpdateDialog(Product product, DialogOptions options)
+    {
+        APIClient apiClient = new APIClient(Configuration);
+        var productDefaults = await apiClient.GetProductDefaultsByProductAsync(product);
+        var parameters = new DialogParameters
+        {
+            ["Product"] =product,
+            ["Action"] = "Update",
+            ["ProductDefaults"] = productDefaults,
+            ["Statuses"] = statuses,
+            ["Systems"] = systems
+        };
+        options.CloseOnEscapeKey = true;
+        var dialog = await DialogService.Show<EditProductDialog>("Edit Product", parameters, options).Result;
+
+        if(dialog.Data != null){
+            var productData = dialog.Data as Product;
+            var responseMessage = await apiClient.UpdateProductAsync(productData);
+            if(responseMessage.StatusCode == System.Net.HttpStatusCode.OK)
+            {
+                Snackbar.Add("Product Updated", Severity.Success);
+            }
+            else
+            {
+                Snackbar.Add("Product Couldn't Be Updated", Severity.Error);
+            }
+        }
+    }
+
+    private async Task CreateDialog(DialogOptions options)
+    {
+        options.CloseOnEscapeKey = true;
+
+        DialogParameters parameters = new DialogParameters
+        {
+            ["Action"] = "Create",
+            ["Statuses"] = statuses,
+            ["Systems"] = systems
+        };
+
+        var dialog = await DialogService.Show<EditProductDialog>("Create Product", parameters, options).Result;
+
+        if (dialog.Data != null)
+        {
+            var productData = dialog.Data as LOSProduct;
+
+            APIClient apiClient = new APIClient(Configuration);
+            var responseMessage = await apiClient.CreateProductAsync(productData);
+            if(responseMessage.StatusCode == System.Net.HttpStatusCode.OK)
+            {
+                string stringResult = await responseMessage.Content.ReadAsStringAsync();
+                CreateLOSProductResult createdProduct = JsonConvert.DeserializeObject<CreateLOSProductResult>(stringResult);
+
+                Elements.Insert(0, createdProduct.Data);
+
+                Snackbar.Add("Product Created", Severity.Success);
+            }else{
+                Snackbar.Add("Product Couldn't Be Created", Severity.Error);
+            }
+            
+        }
+
+    }
+
+}

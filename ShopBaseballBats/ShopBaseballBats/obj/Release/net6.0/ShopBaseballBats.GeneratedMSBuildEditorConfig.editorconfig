@@ -1,0 +1,108 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ShopBaseballBats
+build_property.RootNamespace = ShopBaseballBats
+build_property.ProjectDir = C:\Users\jason\source\repos\ShopBaseballBats\ShopBaseballBats\
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\jason\source\repos\ShopBaseballBats\ShopBaseballBats
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BaseballBats/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFzZWJhbGxCYXRzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BaseballBats/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFzZWJhbGxCYXRzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BaseballBats/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFzZWJhbGxCYXRzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BaseballBats/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFzZWJhbGxCYXRzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BaseballBats/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFzZWJhbGxCYXRzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BaseballBats/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFzZWJhbGxCYXRzXFByaXZhY3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BatBrand/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmF0QnJhbmRcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BatBrand/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmF0QnJhbmRcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BatBrand/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmF0QnJhbmRcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BatBrand/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmF0QnJhbmRcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/BatBrand/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmF0QnJhbmRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/CustomerInfo/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJJbmZvXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/CustomerInfo/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJJbmZvXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/CustomerInfo/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJJbmZvXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/CustomerInfo/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJJbmZvXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/CustomerInfo/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJJbmZvXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/Shared/EditorTemplates/Int32.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVkaXRvclRlbXBsYXRlc1xJbnQzMi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/Shared/EditorTemplates/string.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVkaXRvclRlbXBsYXRlc1xzdHJpbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/jason/source/repos/ShopBaseballBats/ShopBaseballBats/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-n2ihi63as3

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "2jGI+38atxiwGdpXcPnytcJP9q2EwcGEpIbNjplpjDKVtGOHpju58pEDJcrTRaoo9chnPhUucU4Uj3TuhXU8nA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jason\\source\\repos\\RateFinder\\RateFinder\\RateFinder.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jason\\.nuget\\packages\\htmlagilitypack\\1.11.65\\htmlagilitypack.1.11.65.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\selenium.webdriver\\4.24.0\\selenium.webdriver.4.24.0.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\selenium.webdriver.chromedriver\\128.0.6613.11900\\selenium.webdriver.chromedriver.128.0.6613.11900.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\system.configuration.configurationmanager\\8.0.0\\system.configuration.configurationmanager.8.0.0.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\system.security.cryptography.protecteddata\\8.0.0\\system.security.cryptography.protecteddata.8.0.0.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\system.text.encodings.web\\8.0.0\\system.text.encodings.web.8.0.0.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\system.text.json\\8.0.4\\system.text.json.8.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

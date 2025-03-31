@@ -1,0 +1,30 @@
+﻿@page "/"
+@inject PrimeRateScraper Scraper
+@using MudBlazor
+@using MudBlazorTemplates1
+
+<PageTitle>Prime Rate</PageTitle>
+<MudPaper>
+    <MudButton Variant="Variant.Filled" Color="Color.Success" @OnClick="GetRates">Get Rates</MudButton>
+</MudPaper>
+
+<MudText Typo="Typo.h4">Current Rates</MudText>
+<MudText Typo="Typo.body1">WSJ Prime Rate: @primeRate?.WSJPrimeRate</MudText>
+<MudText Typo="Typo.body1">Fed Discount Rate: @primeRate?.FedDiscountRate</MudText>
+<MudText Typo="Typo.body1">Fed Funds Rate: @primeRate?.FedFundsRate</MudText>
+
+@code {
+
+    public PrimeRate primeRate;
+    public async Task GetRates()
+    {
+        primeRate = await Scraper.GetRatesAsync();
+
+        //public async Task OnInitializedAsync()
+        //{
+            
+        //}
+    }
+
+}
+
